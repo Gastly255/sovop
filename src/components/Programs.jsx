@@ -1,9 +1,9 @@
 
 import {GraduationCap, UsersRound, BookOpenText, Trophy, MoveRight} from 'lucide-react'
 import { Link } from 'react-router-dom'
-import nursery from '../assets/nursery.png'
-import primary from '../assets/primary.png'
-import secondary from '../assets/secondary.png'
+import nursery from '../assets/Nursery.png'
+import primary from '../assets/Primary.png'
+import secondary from '../assets/Secondary.png'
 
 export default function Programs() {
     return (
