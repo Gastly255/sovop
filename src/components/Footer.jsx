@@ -6,8 +6,8 @@ import {MapPinCheckInside, Phone, Mail, Clock} from 'lucide-react'
 
 export default function Footer() {
     return (
-        <footer id="contact" className="scroll-mt-4 bg-[#071B3A] text-white py-6 px-8">
-            <div className='grid grid-cols-[2fr_1fr_1fr_2fr] gap-8'>
+        <footer id="contact" className="scroll-mt-4 bg-[#071B3A] text-white py-10 px-5 sm:px-8">
+            <div className='grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_2fr] lg:gap-8'>
                 <div>
                     <div className='flex gap-3'>
                     <img src={logo} alt="logo" className='w-9 h-12' />
@@ -49,7 +49,7 @@ export default function Footer() {
 
                     </div>
                 </div>
-                <div className='pl-4'>
+                <div className='lg:pl-4'>
                     <div>
                         <h1 className='text-lg font-semibold'>Quick Links</h1>
                     </div>
@@ -87,7 +87,7 @@ export default function Footer() {
                         </ul>
                     </div>
                 </div>
-                <div className='flex flex-col border-l border-[#f3f4f63c] pl-4 pr-4'>
+                <div className='flex flex-col border-t border-[#f3f4f63c] pt-6 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0 lg:pl-4 lg:pr-4'>
                     <div>
                         <h1 className='text-lg font-semibold'>Contact Us</h1>
                     </div>
@@ -98,14 +98,14 @@ export default function Footer() {
                         <p className='flex gap-2'><Clock size={15}/> Mon-Fri: 8:00 AM - 3:00 PM</p>
                     </div>
                 </div>
-                <div className='flex flex-col border-l border-[#f3f4f63c] pl-4'>
+                <div className='flex flex-col border-t border-[#f3f4f63c] pt-6 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0 lg:pl-4'>
                     <div>
                         <h1 className='text-lg font-semibold'>Newsletter</h1>
                     </div>
                     <div>
                         <p className='text-xs mt-2'>Subscribe to our newsletter for the latest updates, events, and news from Sovop International School.</p>
-                        <div className='flex gap-2 mt-5 rounded'>
-                            <input className='bg-white text-gray-400 text-sm px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#D89B1D] focus:border-transparent ' type="email" placeholder="Enter your email" />
+                        <div className='flex flex-col gap-2 mt-5 rounded sm:flex-row'>
+                            <input className='min-w-0 w-full bg-white text-gray-700 text-sm px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#D89B1D] focus:border-transparent' type="email" placeholder="Enter your email" />
                             <button type="button" className='bg-[#D89B1D] text-[#1A2238] px-4 py-2 rounded'>Subscribe</button>
                         </div>
                     </div>
@@ -113,7 +113,7 @@ export default function Footer() {
             </div>
             <div className='flex flex-col gap-4 mt-4 border-t border-[#f3f4f63c] justify-between pt-3 text-xs md:flex-row md:items-center'>
                 <p>Copyright &copy; 2023 Sovop International School. All rights reserved.</p>
-                <div className='flex gap-4'>
+                <div className='flex flex-wrap gap-4'>
                     <p>Privacy Policy</p>
                     <p className='border-l border-white/20 pl-4'>Terms & Conditions</p>
                 </div>

@@ -19,7 +19,7 @@ export default function News() {
                         Hero Section
       ====================================================== */}
 
-      <section className="bg-gradient-to-br from-[#071B3A] via-[#0A254D] to-[#071B3A] py-32">
+      <section className="bg-gradient-to-br from-[#071B3A] via-[#0A254D] to-[#071B3A] py-16 sm:py-20 lg:py-32">
 
         <div className="max-w-7xl mx-auto px-6 text-center">
 
@@ -27,7 +27,7 @@ export default function News() {
             NEWS & EVENTS
           </p>
 
-          <h1 className="text-6xl md:text-7xl font-bold text-white mt-6 leading-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mt-6 leading-tight">
             Discover What's Happening <br />
             At Sovop International School
           </h1>
@@ -46,11 +46,11 @@ export default function News() {
                     Featured Story
       ====================================================== */}
 
-      <section className="py-28 bg-white">
+      <section className="py-16 sm:py-20 lg:py-28 bg-white">
 
         <div className="max-w-7xl mx-auto px-6">
 
-          <div className="grid lg:grid-cols-2 gap-20 items-center">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
             {/* Image */}
 
@@ -59,7 +59,7 @@ export default function News() {
               <img
                 src={news4}
                 alt="Prize Giving Ceremony"
-                className="w-full h-[620px] object-cover hover:scale-105 transition duration-700"
+                className="w-full h-72 sm:h-[440px] lg:h-[620px] object-cover hover:scale-105 transition duration-700"
               />
 
             </div>
@@ -80,7 +80,7 @@ export default function News() {
 
               </p>
 
-              <h2 className="text-5xl font-bold text-[#1A2238] leading-tight mt-4">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A2238] leading-tight mt-4">
 
                 Celebrating Excellence at Our Annual Prize Giving Ceremony
 
@@ -132,17 +132,17 @@ export default function News() {
                     Latest News
 ====================================================== */}
 
-<section className="py-28 bg-[#F8FAFC]">
+<section className="py-16 sm:py-20 lg:py-28 bg-[#F8FAFC]">
 
     <div className="max-w-7xl mx-auto px-6">
 
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
 
             <p className="uppercase tracking-[4px] text-[#F4B400] font-semibold">
                 Latest Updates
             </p>
 
-            <h2 className="text-5xl font-bold text-[#1A2238] mt-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A2238] mt-4">
                 News Around Our School
             </h2>
 
@@ -154,7 +154,7 @@ export default function News() {
 
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-10">
 
             {/* Card 1 */}
 
@@ -258,7 +258,7 @@ export default function News() {
                     Upcoming Events
 ====================================================== */}
 
-<section className="py-28 bg-white">
+<section className="py-16 sm:py-20 lg:py-28 bg-white">
 
     <div className="max-w-7xl mx-auto px-6">
 
@@ -268,7 +268,7 @@ export default function News() {
                 Save The Dates
             </p>
 
-            <h2 className="text-5xl font-bold text-[#1A2238] mt-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A2238] mt-4">
                 Upcoming Events
             </h2>
 
@@ -279,13 +279,13 @@ export default function News() {
 
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
 
             {/* Event 1 */}
 
-            <div className="bg-[#F8FAFC] rounded-3xl p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
+            <div className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-8 lg:p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
 
-                <div className="flex items-center gap-5">
+                <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
 
                     <div className="bg-[#071B3A] text-white rounded-2xl px-5 py-4 text-center">
 
@@ -323,9 +323,9 @@ export default function News() {
 
             {/* Event 2 */}
 
-            <div className="bg-[#F8FAFC] rounded-3xl p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
+            <div className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-8 lg:p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
 
-                <div className="flex items-center gap-5">
+                <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
 
                     <div className="bg-[#071B3A] text-white rounded-2xl px-5 py-4 text-center">
 
@@ -363,9 +363,9 @@ export default function News() {
 
             {/* Event 3 */}
 
-            <div className="bg-[#F8FAFC] rounded-3xl p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
+            <div className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-8 lg:p-10 border border-gray-200 hover:-translate-y-2 transition duration-500">
 
-                <div className="flex items-center gap-5">
+                <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
 
                     <div className="bg-[#071B3A] text-white rounded-2xl px-5 py-4 text-center">
 
@@ -410,37 +410,37 @@ export default function News() {
                 Student Spotlight
 ====================================================== */}
 
-<section className="py-28 bg-[#F8FAFC]">
+<section className="py-16 sm:py-20 lg:py-28 bg-[#F8FAFC]">
 
     <div className="max-w-7xl mx-auto px-6">
 
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
 
             <p className="uppercase tracking-[4px] text-[#F4B400] font-semibold">
                 Student Spotlight
             </p>
 
-            <h2 className="text-5xl font-bold text-[#1A2238] mt-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A2238] mt-4">
                 Celebrating Excellence
             </h2>
 
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center bg-white rounded-3xl shadow-lg overflow-hidden">
+        <div className="grid lg:grid-cols-2 gap-0 lg:gap-16 items-center bg-white rounded-2xl sm:rounded-3xl shadow-lg overflow-hidden">
 
             <img
                 src={news2}
                 alt=""
-                className="w-full h-[500px] object-cover"
+                className="w-full h-72 sm:h-[400px] lg:h-[500px] object-cover"
             />
 
-            <div className="p-12">
+            <div className="p-6 sm:p-8 lg:p-12">
 
                 <span className="text-[#F4B400] uppercase tracking-widest font-semibold">
                     Student of the Month
                 </span>
 
-                <h3 className="text-4xl font-bold text-[#1A2238] mt-5">
+                <h3 className="text-3xl sm:text-4xl font-bold text-[#1A2238] mt-5">
                     Sarah Johnson
                 </h3>
 
@@ -474,7 +474,7 @@ export default function News() {
                 School Highlights
 ====================================================== */}
 
-<section className="py-28 bg-white">
+<section className="py-16 sm:py-20 lg:py-28 bg-white">
 
     <div className="max-w-7xl mx-auto px-6">
 
@@ -484,7 +484,7 @@ export default function News() {
                 School Highlights
             </p>
 
-            <h2 className="text-5xl font-bold text-[#1A2238] mt-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A2238] mt-4">
                 Memorable Moments Across Our Campus
             </h2>
 
@@ -498,7 +498,7 @@ export default function News() {
 
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-10">
 
             {[
                 {
@@ -536,7 +536,7 @@ export default function News() {
 
                 <div
                     key={index}
-                    className="bg-[#F8FAFC] rounded-3xl p-8 border border-gray-200 hover:shadow-xl hover:-translate-y-2 transition duration-500"
+                    className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-8 border border-gray-200 hover:shadow-xl hover:-translate-y-2 transition duration-500"
                 >
 
                     <img
@@ -576,7 +576,7 @@ export default function News() {
                 Achievement Statistics
 ====================================================== */}
 
-<section className="py-28 bg-[#071B3A]">
+<section className="py-16 sm:py-20 lg:py-28 bg-[#071B3A]">
 
     <div className="max-w-7xl mx-auto px-6">
 
@@ -586,7 +586,7 @@ export default function News() {
                 Our Impact
             </p>
 
-            <h2 className="text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-4">
                 Excellence in Numbers
             </h2>
 
@@ -600,13 +600,13 @@ export default function News() {
 
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
             {/* Card 1 */}
 
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-10 text-center border border-white/10 hover:bg-white/15 transition">
 
-                <h3 className="text-6xl font-bold text-[#F4B400]">
+                <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#F4B400]">
                     98%
                 </h3>
 
@@ -620,7 +620,7 @@ export default function News() {
 
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-10 text-center border border-white/10 hover:bg-white/15 transition">
 
-                <h3 className="text-6xl font-bold text-[#F4B400]">
+                <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#F4B400]">
                     1,500+
                 </h3>
 
@@ -634,7 +634,7 @@ export default function News() {
 
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-10 text-center border border-white/10 hover:bg-white/15 transition">
 
-                <h3 className="text-6xl font-bold text-[#F4B400]">
+                <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#F4B400]">
                     35+
                 </h3>
 
@@ -648,7 +648,7 @@ export default function News() {
 
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-10 text-center border border-white/10 hover:bg-white/15 transition">
 
-                <h3 className="text-6xl font-bold text-[#F4B400]">
+                <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#F4B400]">
                     25+
                 </h3>
 

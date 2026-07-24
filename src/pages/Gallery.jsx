@@ -25,13 +25,13 @@ export default function Gallery() {
         
         <div className="bg-[#f8f9fc] text-[#071B3A]">
             <Header />
-            <section className="px-6 py-16 md:px-12 lg:px-20">
+            <section className="px-5 py-12 sm:px-6 sm:py-16 md:px-12 lg:px-20">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center mb-12">
                         <p className="uppercase tracking-[0.3em] text-[#F4B400] font-semibold text-sm">
                             Gallery
                         </p>
-                        <h1 className="text-4xl md:text-5xl font-bold mt-4">
+                        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mt-4">
                             Moments from our vibrant school life
                         </h1>
                         <p className="mt-6 text-lg text-gray-600 max-w-3xl mx-auto leading-8">
@@ -49,7 +49,7 @@ export default function Gallery() {
                                     src={image}
                                     alt={`Gallery ${index + 1}`}
                                     onClick={() => setSelectedImage(image)}
-                                    className="h-80 w-full object-cover cursor-pointer hover:scale-105 transition duration-300"
+                                    className="h-60 sm:h-72 lg:h-80 w-full object-cover cursor-pointer hover:scale-105 transition duration-300"
                                 />
                             </div>
                         ))}
@@ -71,22 +71,22 @@ export default function Gallery() {
             {selectedImage && (
                 <div
                     onClick={() => setSelectedImage(null)}
-                    className="fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-8"
+                    className="fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-4 sm:p-8"
                 >
                     <img
                         src={selectedImage}
                         alt="Selected gallery"
-                        className="max-w-6xl max-h-[90vh] rounded-2xl shadow-2xl"
+                        className="max-w-full max-h-[90vh] rounded-xl sm:rounded-2xl shadow-2xl object-contain"
                     />
                 </div>
             )}
 
-            <section className="py-24 bg-[#071B3A]">
+            <section className="py-16 sm:py-20 lg:py-24 bg-[#071B3A]">
                 <div className="max-w-5xl mx-auto text-center px-6">
                     <p className="uppercase tracking-widest text-[#F4B400] font-semibold">
                         Join Our Community
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
                         Become part of the Sovop family
                     </h2>
                     <p className="text-gray-300 mt-8 text-lg leading-8 max-w-3xl mx-auto">
@@ -104,7 +104,7 @@ export default function Gallery() {
                 </div>
             </section>
 
-            <footer className="bg-[#071B3A] text-white pt-20">
+            <footer className="bg-[#071B3A] text-white pt-14 sm:pt-20">
                 <div className="max-w-7xl mx-auto px-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
                         <div>
@@ -179,13 +179,13 @@ export default function Gallery() {
                             <p className="text-gray-300 leading-8 mb-6">
                                 Subscribe to receive updates about admissions, school events, and important announcements.
                             </p>
-                            <div className="flex">
+                            <div className="flex flex-col sm:flex-row gap-2 sm:gap-0">
                                 <input
                                     type="email"
                                     placeholder="Your email"
-                                    className="flex-1 px-4 py-4 rounded-l-lg text-black outline-none"
+                                    className="min-w-0 w-full flex-1 px-4 py-4 rounded-lg sm:rounded-r-none text-black outline-none"
                                 />
-                                <button className="bg-[#F4B400] hover:bg-[#E2A300] text-[#071B3A] px-6 rounded-r-lg font-semibold transition">
+                                <button className="bg-[#F4B400] hover:bg-[#E2A300] text-[#071B3A] px-6 py-4 rounded-lg sm:rounded-l-none font-semibold transition">
                                     Join
                                 </button>
                             </div>
@@ -196,7 +196,7 @@ export default function Gallery() {
                         <p className="text-gray-400">
                             © {new Date().getFullYear()} Sovop International School. All Rights Reserved.
                         </p>
-                        <div className="flex gap-8 text-gray-400">
+                        <div className="flex flex-wrap justify-center gap-4 sm:gap-8 text-gray-400">
                             <a href="#" className="hover:text-[#F4B400] transition">Privacy Policy</a>
                             <a href="#" className="hover:text-[#F4B400] transition">Terms & Conditions</a>
                         </div>
