@@ -16,7 +16,7 @@ export default function Programs() {
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
                 <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row bg-white p-4 rounded-lg shadow">
                     <img src={nursery} alt="Nursery" className="w-full h-52 sm:w-48 sm:h-48 lg:w-full xl:w-48 object-cover rounded-md shrink-0" />
-                    <div className="ml-4">
+                    <div className="mt-4 sm:mt-0 sm:ml-4 lg:mt-4 lg:ml-0 xl:mt-0 xl:ml-4">
                         <h2 className='text-sm font-semibold text-[#1A2238]'>Nursery</h2>
                         <p className='text-xs font-semibold text-[#5B6574]'>A warm and stimulating environment where young learners begin their educational journey through play, creativity, exploration, and care.</p>
                         <Link to="/academics/nursery" className='flex items-center justify-center gap-2 mt-2'>Learn More <MoveRight size={13} /></Link>
@@ -24,7 +24,7 @@ export default function Programs() {
                 </div>
                 <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row bg-white p-4 rounded-lg shadow">
                     <img src={primary} alt="Primary" className="w-full h-52 sm:w-48 sm:h-48 lg:w-full xl:w-48 object-cover rounded-md shrink-0" />
-                    <div className="ml-4">
+                    <div className="mt-4 sm:mt-0 sm:ml-4 lg:mt-4 lg:ml-0 xl:mt-0 xl:ml-4">
                         <h2 className='text-sm font-semibold text-[#1A2238]'>Primary</h2>
                         <p className='text-xs font-semibold text-[#5B6574]'>Building strong academic foundations while encouraging curiosity, confidence, communication, and leadership.</p>
                         <Link to="/academics/primary" className='flex items-center justify-center gap-2 mt-2'>Learn More <MoveRight size={13} /></Link>
@@ -32,7 +32,7 @@ export default function Programs() {
                 </div>
                 <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row bg-white p-4 rounded-lg shadow">
                     <img src={secondary} alt="Secondary" className="w-full h-52 sm:w-48 sm:h-48 lg:w-full xl:w-48 object-cover rounded-md shrink-0" />
-                    <div className="ml-4">
+                    <div className="mt-4 sm:mt-0 sm:ml-4 lg:mt-4 lg:ml-0 xl:mt-0 xl:ml-4">
                     <h2 className='text-sm font-semibold text-[#1A2238]'>Secondary</h2>
                     <p className='text-xs font-semibold text-[#5B6574]'>Preparing students for higher education and future careers through academic excellence, innovation, and practical learning.</p>
                     <Link to="/academics/secondary" className='flex items-center justify-center gap-2 mt-2'>Learn More <MoveRight size={13} /></Link>
